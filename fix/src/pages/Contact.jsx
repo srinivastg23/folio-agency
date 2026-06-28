@@ -50,7 +50,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="font-semibold text-dark mb-1">Phone</p>
-                    <p className="text-gray-500 text-sm">+1 (555) 000-0000</p>
+                    <p className="text-gray-500 text-sm">+91 9998887766</p>
                   </div>
                 </div>
 
@@ -76,7 +76,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="font-semibold text-dark mb-1">Office</p>
-                    <p className="text-gray-500 text-sm">123 Design Street, San Francisco, CA 94103</p>
+                    <p className="text-gray-500 text-sm">123 Hitech Street, Hyderabad, 500032</p>
                   </div>
                 </div>
               </div>
